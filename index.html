@@ -3,93 +3,99 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0c1119">
-  <meta name="description" content="LoxoSec by git5. Independent projects for Termux, Linux, and local-first computing. Explore the featured project, Deus Ex Machina.">
-  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f0eee5">
+  <meta name="description" content="LoxoSec by git5: an independent software lab for Termux and Linux. Explore Deus Ex Machina, a local assistant for projects and code.">
   <meta property="og:title" content="LoxoSec by git5 · Deus Ex Machina">
-  <meta property="og:description" content="An independent software lab for Termux and Linux. Meet DEM, a local workspace that remembers where you left off.">
+  <meta property="og:description" content="Tools for the local machine. Explore DEM, the featured LoxoSec project for Termux and Linux.">
+  <meta property="og:type" content="website">
   <meta property="og:url" content="https://git5loxosec.github.io/">
   <link rel="canonical" href="https://git5loxosec.github.io/">
+  <link rel="stylesheet" href="field.css">
   <link rel="icon" href="favicon.png">
-  <link rel="stylesheet" href="loxo.css">
   <title>LoxoSec by git5 · Deus Ex Machina</title>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="bar">
-    <div class="wrap bar-inner">
-      <a class="brand" href="./" aria-label="LoxoSec home">
-        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6 7v17h13M13 7h13v17h-7M13 12h7v6h-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <span>LoxoSec <small>by git5</small></span>
-      </a>
-      <nav aria-label="Main" class="nav">
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="topbrand" href="./" aria-label="LoxoSec home"><span class="symbol" aria-hidden="true">L/</span><span>LOXOSEC <small>BY GIT5</small></span></a>
+      <nav aria-label="Main navigation">
         <a href="#projects">Projects</a>
         <a href="#about">About</a>
-        <a class="profile" href="https://github.com/git5loxosec">GitHub <svg class="external-icon" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="profile" href="https://github.com/git5loxosec">GitHub <span class="arrow up" aria-hidden="true"></span></a>
       </nav>
     </div>
   </header>
 
-  <main id="main" class="wrap">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="dot"></span> Featured project <span class="slash">/</span> 01</p>
-        <h1 id="hero-title">Deus Ex<br class="desktop-break"> <em>Machina</em><span class="period">.</span></h1>
-        <p class="tagline">Autonomous Cognitive Presence</p>
-        <p class="hero-summary">A local workspace that remembers where you left off. Plan work across projects, build in the terminal or Studio, and verify what actually changed.</p>
+  <main id="main" class="shell">
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="meta">Independent software lab</p>
+        <h1 id="page-title">LoxoSec<span>.</span></h1>
+      </div>
+      <p class="intro-line">Tools for the local machine.<br><span>Open-source work by git5, from Termux to Linux.</span></p>
+    </section>
+
+    <section class="feature" aria-labelledby="dem-title">
+      <div class="feature-main">
+        <p class="feature-index"><span>01 / FEATURED</span> <span>DEM &nbsp; v2.0.0</span></p>
+        <h2 id="dem-title">Deus Ex<br> Machina<span>.</span></h2>
+        <p class="feature-tag">Autonomous Cognitive Presence</p>
+        <p class="feature-deck">A local coding assistant for Android and Linux. Pick up a project where you left off, change code in the terminal or Studio, and check what actually changed.</p>
         <div class="actions">
-          <a class="button primary" href="https://github.com/git5loxosec/deus-ex-machina/releases/download/v2.0.0/DEM-v2.0.0-Termux-Android.zip">
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M12 3v12m-4-4 4 4 4-4M5 17v3h14v-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Download for Termux
-          </a>
-          <a class="button secondary" href="https://github.com/git5loxosec/deus-ex-machina">View repository <svg class="external-icon" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="download" href="https://github.com/git5loxosec/deus-ex-machina/releases/download/v2.0.0/DEM-v2.0.0-Termux-Android.zip">Download for Android ARM64 <span aria-hidden="true">↓</span></a>
+          <a class="guide" href="https://github.com/git5loxosec/deus-ex-machina/blob/main/docs/GUIA.md#instalación-y-actualización">Installation guide <span class="arrow up" aria-hidden="true"></span></a>
         </div>
-        <p class="platform">v2.0.0 <span>·</span> Android ARM64 <span>·</span> Linux from source</p>
+        <p class="requirements">Termux on Android · Linux from source. Android integration requires a compatible Termux:API add-on.</p>
       </div>
 
-      <div class="art" aria-hidden="true">
-        <div class="art-top"><span><i></i> DEM / STUDIO</span><span>LOCAL RUNTIME</span></div>
-        <svg class="orbit" viewBox="0 0 480 340" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="arc" x1="32" y1="45" x2="440" y2="290" gradientUnits="userSpaceOnUse"><stop stop-color="#6de5d8"/><stop offset=".55" stop-color="#79a9ff"/><stop offset="1" stop-color="#bb9bff"/></linearGradient>
-            <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(240 167) rotate(90) scale(145 195)" gradientUnits="userSpaceOnUse"><stop stop-color="#4e79a9" stop-opacity=".42"/><stop offset="1" stop-color="#121b29" stop-opacity="0"/></radialGradient>
-          </defs>
-          <ellipse cx="240" cy="167" rx="199" ry="158" fill="url(#glow)"/>
-          <path d="M240 30v260M80 167h320" stroke="#758ba3" stroke-opacity=".3" stroke-dasharray="3 6"/>
-          <circle cx="240" cy="167" r="127" stroke="#91a9c1" stroke-opacity=".22" stroke-dasharray="2 6"/>
-          <circle cx="240" cy="167" r="104" stroke="#9aabcc" stroke-opacity=".24"/>
-          <ellipse cx="240" cy="167" rx="171" ry="58" transform="rotate(-28 240 167)" stroke="url(#arc)" stroke-width="1.6"/>
-          <ellipse cx="240" cy="167" rx="171" ry="58" transform="rotate(30 240 167)" stroke="url(#arc)" stroke-opacity=".55"/>
-          <circle cx="240" cy="167" r="70" fill="#111d2c" stroke="url(#arc)" stroke-width="2"/>
-          <circle cx="240" cy="167" r="62" stroke="#8ca8bd" stroke-opacity=".28"/>
-          <path d="M207 190l33-61 33 61m-74 0h82m-53 0 12-23 12 23" stroke="#ecf9ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="91" cy="235" r="6" fill="#83ffe8"/><circle cx="382" cy="92" r="5" fill="#bdabff"/>
-          <circle cx="375" cy="247" r="3" fill="#b3a5ff"/>
-          <g fill="#b5c4d5" font-family="monospace" font-size="10" letter-spacing="1.1"><text x="37" y="91">01 / PLAN</text><text x="339" y="291">02 / VERIFY</text></g>
-        </svg>
-        <div class="art-bottom"><span>TERMUX + LINUX</span><span>RUST CORE</span><span>LOCAL STATE</span></div>
+      <figure class="workflow">
+        <figcaption><span>FIG. 01</span><span>THE DEM WORKFLOW</span></figcaption>
+        <div class="diagram" aria-hidden="true">
+          <div class="node"><span>01</span><div><b>Project memory</b><small>Recover the objective and context</small></div></div>
+          <i></i>
+          <div class="node node-active"><span>02</span><div><b>Plan and act</b><small>Terminal or browser-based Studio</small></div></div>
+          <i></i>
+          <div class="node"><span>03</span><div><b>Verify and save</b><small>Check what changed; keep the result</small></div></div>
+        </div>
+        <p class="workflow-alt">Project memory, planning and execution, verification and persistence.</p>
+        <a class="workflow-link" href="https://github.com/git5loxosec/deus-ex-machina">View DEM source <span class="arrow up" aria-hidden="true"></span></a>
+      </figure>
+    </section>
+
+    <section class="notes" aria-label="DEM highlights">
+      <article><span class="meta">01 / CONTINUITY</span><h2>Projects that resume.</h2><p>Keep history, plans, blockers and reminders separate for each project. Reopen the same workspace to pick up pending work.</p></article>
+      <article><span class="meta">02 / STUDIO</span><h2>Changes you can check.</h2><p>Edit project files and Studio modules. Review the differences, test on a working copy, and verify the result before moving on.</p></article>
+      <article><span class="meta">03 / PROTECTION</span><h2>Local defense &amp; recovery.</h2><p>Review sensitive actions. DEM can suspend its own session and recover Studio if the active interface changes unexpectedly.</p></article>
+    </section>
+
+    <section id="projects" class="index" aria-labelledby="projects-title">
+      <p class="meta">THE WORKBENCH / PROJECT INDEX</p>
+      <h2 id="projects-title">Selected work</h2>
+      <div class="entry">
+        <span class="entry-number">01</span>
+        <div><h3>Deus Ex Machina</h3><p>Rust workspace for project continuity, live Studio editing and Android integration.</p></div>
+        <a href="https://github.com/git5loxosec/deus-ex-machina#readme">Project docs <span class="arrow up" aria-hidden="true"></span></a>
       </div>
-    </section>
-
-    <section class="capabilities" aria-label="What DEM does">
-      <article><span class="number">01 /</span><h2>Pick up where you left off.</h2><p>Keep separate project histories, plans, blockers and reminders. Resume a pending step after restarting.</p></article>
-      <article><span class="number">02 /</span><h2>Build and verify.</h2><p>Review file edits, try interface changes in a working copy, and check the result before calling it done.</p></article>
-      <article><span class="number">03 /</span><h2>Keep control local.</h2><p>Review sensitive actions. DEM can suspend its own session and recover Studio if the active interface changes unexpectedly.</p></article>
-    </section>
-
-    <section id="projects" class="section" aria-labelledby="projects-title">
-      <div class="section-head"><div><p class="eyebrow">The workbench</p><h2 id="projects-title">Selected projects</h2></div><p>Independent tools built for the terminal, the browser and the devices we already carry.</p></div>
-      <div class="project-grid">
-        <article class="project featured"><div class="project-meta"><span>01</span><span class="pill">Featured</span></div><h3>Deus Ex Machina</h3><p>A Rust workspace for ongoing projects, live Studio editing and checked execution. Termux:API adds supported Android features such as battery status, voice and project notifications.</p><a href="https://github.com/git5loxosec/deus-ex-machina#readme">Explore DEM <svg class="external-icon" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article>
-        <article class="project"><div class="project-meta"><span>02</span><span class="pill muted">Android tooling</span></div><h3>Authai</h3><p>A Termux-first builder for debug APKs from existing Gradle projects. It stages a working copy so the original project stays unchanged.</p><a href="https://github.com/git5loxosec/Authai">Explore Authai <svg class="external-icon" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article>
+      <div class="entry">
+        <span class="entry-number">02</span>
+        <div><h3>Authai</h3><p>Build debug APKs from existing Gradle projects in Termux, using a separate working copy.</p></div>
+        <a href="https://github.com/git5loxosec/Authai">Repository <span class="arrow up" aria-hidden="true"></span></a>
       </div>
     </section>
 
-    <section id="about" class="section about" aria-labelledby="about-title">
-      <div><p class="eyebrow">About the lab</p><h2 id="about-title">LoxoSec by git5.</h2></div>
-      <div><p>An independent corner of the web for curiosity about cybersecurity, Linux and Android. The work is hands-on: build locally, make the behavior observable, and leave the operator in control.</p><a href="https://github.com/git5loxosec">Visit git5 on GitHub <svg class="external-icon" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div><p class="meta">ABOUT</p><h2 id="about-title">LoxoSec by git5.</h2></div>
+      <div><p>An independent corner of the web for cybersecurity, Linux and Android. The work is hands-on: build locally, verify results and leave the operator in control.</p><a href="https://github.com/git5loxosec">Find git5 on GitHub <span class="arrow up" aria-hidden="true"></span></a></div>
     </section>
   </main>
 
-  <footer class="wrap footer"><span>LoxoSec <span class="slash">/</span> git5</span><a href="https://github.com/git5loxosec/deus-ex-machina/releases/tag/v2.0.0">DEM release notes <svg class="external-icon" aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="visits"><span id="visit-heading">Site visits</span><iframe src="visitors.html" title="Original LoxoSec visitor counter" aria-describedby="visit-heading" sandbox="allow-scripts allow-popups" width="124" height="88"></iframe></div></footer>
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <span class="footer-brand">LoxoSec / git5</span>
+      <a href="https://github.com/git5loxosec/deus-ex-machina/releases/tag/v2.0.0">DEM release notes <span class="arrow up" aria-hidden="true"></span></a>
+      <div class="visits"><span id="visit-heading">Site visits</span><iframe src="visitors.html" title="Original LoxoSec visitor counter" aria-describedby="visit-heading" sandbox="allow-scripts allow-popups" width="124" height="88"></iframe></div>
+    </div>
+  </footer>
 </body>
 </html>
