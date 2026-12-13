@@ -29,8 +29,8 @@
     <link rel="icon" href="../favicon.png">
     <link rel="stylesheet" href="../style.css">
     <link rel="stylesheet" href="../dem-home.css">
-    <link rel="stylesheet" href="../dem-videos.css">
-    <script src="../dem-videos.js" defer></script>
+    <link rel="stylesheet" href="../dem-videos.css?v=2">
+    <script src="../dem-videos.js?v=2" defer></script>
 </head>
 <body>
     <div class="gradient-background" aria-hidden="true">
@@ -188,6 +188,14 @@
     <dialog class="clip-player" aria-labelledby="clip-title">
         <div class="clip-bar">
             <h2 id="clip-title"></h2>
+            <label class="clip-subs" title="Subtítulos">
+                <span aria-hidden="true">CC</span>
+                <select aria-label="Subtítulos">
+                    <option value="" aria-label="Sin subtítulos">No</option>
+                    <option value="es" aria-label="Español">ES</option>
+                    <option value="en" aria-label="Inglés">EN</option>
+                </select>
+            </label>
             <a class="clip-download" download><span aria-hidden="true">↓</span> MP4</a>
             <form method="dialog">
                 <button type="submit" aria-label="Cerrar" autofocus>×</button>

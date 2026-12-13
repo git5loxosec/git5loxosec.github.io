@@ -118,6 +118,25 @@ html:has(.clip-player[open]) { overflow: hidden; }
 .clip-player::backdrop { background: #01040bea; }
 .clip-bar { display: flex; align-items: center; gap: .4rem; min-height: 3.25rem; padding: 0 .4rem 0 .75rem; }
 .clip-bar h2 { margin-right: auto; font-size: .9rem; }
+.clip-subs {
+    display: inline-flex;
+    align-items: center;
+    gap: .2rem;
+    color: var(--muted);
+    font-size: .75rem;
+    font-weight: bold;
+}
+.clip-subs select {
+    font-size: .81rem;
+    color: var(--cyan);
+    background: #101b2e;
+    border: 1px solid var(--edge);
+    border-radius: .45rem;
+    padding: 0 .15rem;
+    min-height: 44px;
+    cursor: pointer;
+}
+.clip-subs select:focus-visible { outline: 2px solid var(--cyan); }
 .clip-bar button, .clip-download {
     min-height: 44px;
     min-width: 44px;
@@ -145,3 +164,9 @@ html:has(.clip-player[open]) { overflow: hidden; }
     background: black;
 }
 .clip-player.wide video { aspect-ratio: 16 / 9; }
+
+@media (max-width: 375px), (max-height: 640px) {
+    .clip-bar { gap: .2rem; padding-left: .5rem; }
+    .clip-bar h2 { font-size: .81rem; }
+    .clip-download { padding-inline: .12rem; }
+}
