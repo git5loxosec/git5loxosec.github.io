@@ -69,8 +69,9 @@
         video.poster = clip.querySelector('img').src;
         video.src = clip.href;
         const base = new URL(spot ? 'dem' : clip.id, clip.href).href;
-        if (spot) addTrack(base + '-es.vtt', 'es', 'Español');
-        addTrack(base + '-en.vtt', 'en', 'English');
+        const version = new URL(clip.href).search;
+        if (spot) addTrack(base + '-es.vtt' + version, 'es', 'Español');
+        addTrack(base + '-en.vtt' + version, 'en', 'English');
         dialog.showModal();
         // Native controls remain available when the browser blocks playback.
         if (play) video.play().catch(() => {});
