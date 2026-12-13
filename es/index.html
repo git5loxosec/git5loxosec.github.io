@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Deus Ex Machina · LoxoSec</title>
+    <meta name="description" content="Deus Ex Machina es un entorno local de desarrollo para Termux y Linux, con memoria persistente por proyecto, terminal y un estudio web.">
+    <meta property="og:title" content="Deus Ex Machina · LoxoSec">
+    <meta property="og:description" content="Trabaja con tu código desde Termux o Linux. Retoma tus proyectos sin perder el contexto.">
+    <meta property="og:url" content="https://git5loxosec.github.io/es/">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://git5loxosec.github.io/es/">
+    <link rel="alternate" hreflang="en" href="https://git5loxosec.github.io/">
+    <link rel="alternate" hreflang="es" href="https://git5loxosec.github.io/es/">
+    <link rel="alternate" hreflang="x-default" href="https://git5loxosec.github.io/">
+    <link rel="icon" href="../favicon.png">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../dem-home.css">
+</head>
+<body>
+    <div class="gradient-background" aria-hidden="true">
+        <div class="gradient-sphere sphere-1"></div>
+        <div class="gradient-sphere sphere-2"></div>
+        <div class="gradient-sphere sphere-3"></div>
+        <div class="glow"></div>
+        <div class="grid-overlay"></div>
+        <div class="noise-overlay"></div>
+    </div>
+
+    <div class="bg-overlay">
+        <a class="skip-link" href="#main">Saltar al contenido</a>
+        <header class="glass-header dem-header">
+            <a class="project-brand" href="./"><strong>LoxoSec</strong><span>por git5</span></a>
+            <nav aria-label="Deus Ex Machina">
+                <a href="#capabilities">Funciones</a>
+                <a href="https://github.com/git5loxosec/deus-ex-machina">GitHub</a>
+                <a class="language-link" href="../" lang="en" hreflang="en" rel="alternate">English</a>
+            </nav>
+        </header>
+
+        <main class="dem-page" id="main">
+            <section class="hero" aria-labelledby="product-title">
+                <div class="hero-text">
+                    <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Presencia cognitiva autónoma</p>
+                    <h1 id="product-title">Deus Ex<br class="wide-break"> Machina</h1>
+                    <p class="lede">Un entorno local de desarrollo para Termux y Linux. Trabaja en la terminal o en Studio, verifica qué cambió y retoma el trabajo donde lo dejaste.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="https://github.com/git5loxosec/deus-ex-machina/releases/download/v2.0.0/DEM-v2.0.0-Termux-Android.zip">Descargar para Termux <span aria-hidden="true">↓</span></a>
+                        <a class="button button-secondary" href="https://github.com/git5loxosec/deus-ex-machina/blob/main/docs/GUIA.md">Guía de instalación</a>
+                    </div>
+                    <p class="release-info"><a href="https://github.com/git5loxosec/deus-ex-machina/releases/tag/v2.0.0">Versión 2.0.0</a> <span aria-hidden="true">·</span> Android ARM64 <span aria-hidden="true">·</span> Termux:API</p>
+                </div>
+                <div class="hero-art" aria-hidden="true">
+                    <img src="../dem-orbit.svg" width="430" height="430" alt="">
+                </div>
+            </section>
+
+            <section class="capabilities" id="capabilities" aria-labelledby="capabilities-title">
+                <h2 id="capabilities-title">Qué puedes hacer con DEM</h2>
+                <div class="capability-grid">
+                    <article>
+                        <p class="feature-label">01 / DESARROLLO</p>
+                        <h3>Terminal y Studio</h3>
+                        <p>Inspecciona archivos, edita código, ejecuta comandos y modifica la interfaz de Studio. Prueba los cambios antes de adoptarlos y vuelve a una versión anterior si hace falta.</p>
+                    </article>
+                    <article>
+                        <p class="feature-label">02 / CONTINUIDAD</p>
+                        <h3>Memoria y planificación</h3>
+                        <p>Guarda las notas, decisiones, tareas y bloqueos de cada proyecto. Cuando vuelvas, revisa qué queda pendiente y qué se verificó.</p>
+                    </article>
+                    <article>
+                        <p class="feature-label">03 / RECUPERACIÓN</p>
+                        <h3>Protección local</h3>
+                        <p>Pausa las tareas que gestiona DEM, revoca el acceso a Studio o restaura su interfaz integrada. Estos controles se aplican al entorno de DEM, no al dispositivo completo.</p>
+                    </article>
+                    <article>
+                        <p class="feature-label">04 / EN TU TELÉFONO</p>
+                        <h3>Integración con Android</h3>
+                        <p>Con Termux:API instalado y los permisos necesarios, DEM puede consultar el nivel de batería y el estado de carga, enviar notificaciones, activar la vibración, leer texto en voz alta o usar el dictado.</p>
+                    </article>
+                </div>
+            </section>
+            <section class="system-note" aria-labelledby="docs-title">
+                <div>
+                    <h2 id="docs-title">Núcleo local en Rust. Tú eliges el modelo.</h2>
+                    <p>El historial de tus proyectos se guarda en el dispositivo. Si usas un modelo remoto, una consulta puede incluir contexto del proyecto.</p>
+                </div>
+                <a href="https://github.com/git5loxosec/deus-ex-machina/blob/main/docs/ARQUITECTURA.md">Ver la arquitectura <span aria-hidden="true">↗</span></a>
+            </section>
+        </main>
+
+        <footer class="app-footer dem-footer">
+            <iframe src="../visitors.html" title="Contador de visitas original de LoxoSec" sandbox="allow-scripts allow-popups" width="128" height="91"></iframe><br>
+            LoxoSec 2022 <br> Hecho con ♥️ &amp; 🐘
+        </footer>
+    </div>
+</body>
+</html>
