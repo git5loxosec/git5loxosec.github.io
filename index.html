@@ -29,6 +29,8 @@
     <link rel="icon" href="favicon.png">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="dem-home.css">
+    <link rel="stylesheet" href="dem-videos.css">
+    <script src="dem-videos.js" defer></script>
 </head>
 <body>
     <div class="gradient-background" aria-hidden="true">
@@ -59,12 +61,87 @@
                     <p class="lede">A local coding workspace for Termux and Linux. Work in the terminal or in Studio, verify what changed, and pick up where you left off.</p>
                     <div class="hero-actions">
                         <a class="button button-primary" href="https://github.com/git5loxosec/deus-ex-machina/releases/download/v2.0.0/DEM-v2.0.0-Termux-Android.zip">Download for Termux <span aria-hidden="true">↓</span></a>
+                        <a class="button button-secondary watch-link" href="#videos"><span aria-hidden="true"></span>Watch videos</a>
                         <a class="button button-secondary" href="https://github.com/git5loxosec/deus-ex-machina/blob/main/docs/GUIA.md">Install guide</a>
                     </div>
                     <p class="release-info"><a href="https://github.com/git5loxosec/deus-ex-machina/releases/tag/v2.0.0">v2.0.0 release</a> <span aria-hidden="true">·</span> Android ARM64 <span aria-hidden="true">·</span> Termux:API</p>
                 </div>
                 <div class="hero-art" aria-hidden="true">
                     <img src="dem-orbit.svg" width="430" height="430" alt="">
+                </div>
+            </section>
+
+            <section class="videos" id="videos" aria-labelledby="videos-title">
+                <h2 id="videos-title">DEM in action</h2>
+                <p class="video-credit">Spanish narration by Alejandra · <a href="https://elevenlabs.io/">ElevenLabs</a></p>
+                <div class="video-grid">
+                    <div class="spots">
+                        <a class="clip" id="tv" href="media/dem/tv.mp4">
+                            <span class="clip-frame">
+                                <img src="media/dem/tv.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                                <span class="clip-play" aria-hidden="true"></span>
+                                <span class="clip-time">0:30</span>
+                            </span>
+                            <strong>TV spot</strong>
+                            <span class="clip-summary">Landscape</span>
+                        </a>
+                        <a class="clip" id="vertical" href="media/dem/vertical.mp4">
+                            <span class="clip-frame">
+                                <img src="media/dem/vertical.webp" alt="" width="504" height="896" loading="lazy" decoding="async">
+                                <span class="clip-play" aria-hidden="true"></span>
+                                <span class="clip-time">0:30</span>
+                            </span>
+                            <strong>Vertical spot</strong>
+                            <span class="clip-summary">For mobile</span>
+                        </a>
+                    </div>
+                    <div class="demos">
+                        <a class="clip" id="boton" href="media/dem/boton.mp4">
+                            <span class="clip-frame">
+                                <img src="media/dem/boton.webp" alt="" width="432" height="768" loading="lazy" decoding="async">
+                                <span class="clip-play" aria-hidden="true"></span>
+                                <span class="clip-time">0:18</span>
+                            </span>
+                            <strong>Custom button</strong>
+                            <span class="clip-summary">Build a tap counter.</span>
+                        </a>
+                        <a class="clip" id="plugins" href="media/dem/plugins.mp4">
+                            <span class="clip-frame">
+                                <img src="media/dem/plugins.webp" alt="" width="432" height="768" loading="lazy" decoding="async">
+                                <span class="clip-play" aria-hidden="true"></span>
+                                <span class="clip-time">0:18</span>
+                            </span>
+                            <strong>Plugins</strong>
+                            <span class="clip-summary">Find a repository and plan a route.</span>
+                        </a>
+                        <a class="clip" id="biblioteca" href="media/dem/biblioteca.mp4">
+                            <span class="clip-frame">
+                                <img src="media/dem/biblioteca.webp" alt="" width="432" height="768" loading="lazy" decoding="async">
+                                <span class="clip-play" aria-hidden="true"></span>
+                                <span class="clip-time">0:14</span>
+                            </span>
+                            <strong>Library</strong>
+                            <span class="clip-summary">Find the exact passage in a PDF.</span>
+                        </a>
+                        <a class="clip" id="proyectos" href="media/dem/proyectos.mp4">
+                            <span class="clip-frame">
+                                <img src="media/dem/proyectos.webp" alt="" width="432" height="768" loading="lazy" decoding="async">
+                                <span class="clip-play" aria-hidden="true"></span>
+                                <span class="clip-time">0:16</span>
+                            </span>
+                            <strong>Projects</strong>
+                            <span class="clip-summary">Turn an idea into a file.</span>
+                        </a>
+                        <a class="clip" id="studio" href="media/dem/studio.mp4">
+                            <span class="clip-frame">
+                                <img src="media/dem/studio.webp" alt="" width="432" height="768" loading="lazy" decoding="async">
+                                <span class="clip-play" aria-hidden="true"></span>
+                                <span class="clip-time">0:14</span>
+                            </span>
+                            <strong>Studio</strong>
+                            <span class="clip-summary">Give your chat a rainbow sky.</span>
+                        </a>
+                    </div>
                 </div>
             </section>
 
@@ -107,5 +184,16 @@
             LoxoSec 2022 <br> Built with ♥️ &amp; 🐘
         </footer>
     </div>
+
+    <dialog class="clip-player" aria-labelledby="clip-title">
+        <div class="clip-bar">
+            <h2 id="clip-title"></h2>
+            <a class="clip-download" download><span aria-hidden="true">↓</span> MP4</a>
+            <form method="dialog">
+                <button type="submit" aria-label="Close" autofocus>×</button>
+            </form>
+        </div>
+        <video controls playsinline preload="none" aria-labelledby="clip-title"></video>
+    </dialog>
 </body>
 </html>
