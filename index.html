@@ -13,6 +13,15 @@
     <title>LoxoSec by git5</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="favicon.png">
+    <script src="github-sync.js" defer></script>
+    <style>
+        .repo-section > h2 { font-size: 1rem; margin-bottom: 14px; }
+        #repos-container { display: grid; gap: 20px; }
+        .repo-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+        .repo-heading h3 { color: #00f0ff; font-size: 1.1rem; overflow-wrap: anywhere; }
+        .repo-stars { color: #f2cc60; font-size: .9em; white-space: nowrap; }
+        .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    </style>
 </head>
 
 <body>
@@ -58,15 +67,71 @@
                     </div>
                 </div>
             </article>
-            <article class="app-card" id="authai">
-                <div class="card-content">
-                    <h2>Authai</h2>
-                    <p>Build debug APKs from existing Gradle projects in Termux using a separate working copy.</p>
-                    <div class="card-buttons">
-                        <a href="https://github.com/git5loxosec/Authai">Source</a>
-                    </div>
+            <section class="repo-section" aria-labelledby="repo-title">
+                <h2 id="repo-title">Repositories by stars</h2>
+                <div id="repos-container">
+                    <article class="app-card" data-repo="Authai">
+                        <div class="card-content">
+                            <div class="repo-heading">
+                                <h3>Authai</h3>
+                                <span class="repo-stars"><span aria-hidden="true">★</span> <span data-stars>6</span><span class="sr-only"> GitHub stars</span></span>
+                            </div>
+                            <p>Build debug APKs from existing Gradle projects in Termux using a separate working copy.</p>
+                            <div class="card-buttons">
+                                <a href="https://github.com/git5loxosec/Authai" aria-label="Authai source">Source</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="app-card" data-repo="gtconsole_script">
+                        <div class="card-content">
+                            <div class="repo-heading">
+                                <h3>gtconsole_script</h3>
+                                <span class="repo-stars"><span aria-hidden="true">★</span> <span data-stars>3</span><span class="sr-only"> GitHub stars</span></span>
+                            </div>
+                            <p>Set up the Google Cloud CLI in Termux.</p>
+                            <div class="card-buttons">
+                                <a href="https://github.com/git5loxosec/gtconsole_script" aria-label="gtconsole_script source">Source</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="app-card" data-repo="flutter_dart_script">
+                        <div class="card-content">
+                            <div class="repo-heading">
+                                <h3>flutter_dart_script</h3>
+                                <span class="repo-stars"><span aria-hidden="true">★</span> <span data-stars>2</span><span class="sr-only"> GitHub stars</span></span>
+                            </div>
+                            <p>Set up Flutter and Dart on Kali Linux.</p>
+                            <div class="card-buttons">
+                                <a href="https://github.com/git5loxosec/flutter_dart_script" aria-label="flutter_dart_script source">Source</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="app-card" data-repo="Juan-Mecha">
+                        <div class="card-content">
+                            <div class="repo-heading">
+                                <h3>Juan-Mecha</h3>
+                                <span class="repo-stars"><span aria-hidden="true">★</span> <span data-stars>0</span><span class="sr-only"> GitHub stars</span></span>
+                            </div>
+                            <p>An early video game project.</p>
+                            <div class="card-buttons">
+                                <a href="https://github.com/git5loxosec/Juan-Mecha" aria-label="Juan-Mecha source">Source</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="app-card" data-repo="tstyle_script">
+                        <div class="card-content">
+                            <div class="repo-heading">
+                                <h3>tstyle_script</h3>
+                                <span class="repo-stars"><span aria-hidden="true">★</span> <span data-stars>0</span><span class="sr-only"> GitHub stars</span></span>
+                            </div>
+                            <p>Customize the look and shell setup of Termux without root.</p>
+                            <div class="card-buttons">
+                                <a href="https://github.com/git5loxosec/tstyle_script" aria-label="tstyle_script source">Source</a>
+                            </div>
+                        </div>
+                    </article>
                 </div>
-            </article>
+            </section>
         </main>
 
         <footer class="app-footer">
