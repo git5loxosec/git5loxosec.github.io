@@ -72,3 +72,5 @@ h1 em{font-style:normal;color:var(--mint)}
 @media(max-width:360px){.bar-inner{gap:.55rem}.nav{gap:.45rem;font-size:.74rem}.button{font-size:.8rem;padding-inline:.6rem}.footer{padding-block:.5rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .external-icon{width:.86rem;height:.86rem;flex:none}
+
+.footer{padding-block:.8rem}.visits{display:grid;gap:.4rem}.visits>span{color:var(--fg)}.visits iframe{display:block;border:0;background:transparent}
