@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="704 -59 430 430" width="430" height="430" role="img" aria-labelledby="name desc">
+  <title id="name">Deus Ex Machina</title>
+  <desc id="desc">Autonomous Cognitive Presence. El emblema de DEM Studio en el centro de una órbita cian y violeta.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2=".15">
+      <stop stop-color="#060e1f"/><stop offset=".53" stop-color="#0b132c"/><stop offset="1" stop-color="#151336"/>
+    </linearGradient>
+    <linearGradient id="spectrum" x1=".07" y1=".27" x2=".9" y2=".73">
+      <stop stop-color="#5cf4ff"/><stop offset=".42" stop-color="#74baff"/><stop offset="1" stop-color="#ad83ff"/>
+    </linearGradient>
+    <radialGradient id="bloom">
+      <stop stop-color="#38d2ff" stop-opacity=".29"/><stop offset=".47" stop-color="#4c54be" stop-opacity=".23"/><stop offset="1" stop-color="#5743fa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core" cx=".34" cy=".12" r="1.1">
+      <stop stop-color="#175771"/><stop offset=".56" stop-color="#0c1939"/><stop offset="1" stop-color="#302261"/>
+    </radialGradient>
+    <pattern id="stars" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#99dafe" opacity=".23"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1140" height="312" rx="24"/></clipPath>
+    <path id="mark" d="M5 26 16 5l11 21M1 26h30M12 26l4-8 4 8"/>
+    <ellipse id="orbit" rx="188" ry="66"/>
+    <g id="ribbon" stroke="url(#spectrum)">
+      <use xlink:href="#orbit" transform="rotate(0)"/>
+      <use xlink:href="#orbit" transform="rotate(4)"/>
+      <use xlink:href="#orbit" transform="rotate(8)"/>
+      <use xlink:href="#orbit" transform="rotate(12)"/>
+      <use xlink:href="#orbit" transform="rotate(16)"/>
+    </g>
+  </defs>
+  <g>
+    <g transform="translate(919 156)" fill="none">
+      <circle r="342" fill="url(#bloom)"/>
+      <circle r="228" stroke="#88bdff" stroke-opacity=".12"/>
+      <circle r="203" stroke="#a4c7ff" stroke-opacity=".25" stroke-dasharray="2 13.95"/>
+      <circle r="134" stroke="#a4bcff" stroke-dasharray="1 6.017" stroke-opacity=".6" stroke-width="4"/>
+      <g opacity=".53" stroke-width="1.2">
+        <use xlink:href="#ribbon" transform="rotate(-49)"/>
+        <use xlink:href="#ribbon" transform="rotate(-29)"/>
+        <use xlink:href="#ribbon" transform="rotate(-9)" opacity=".58"/>
+        <use xlink:href="#ribbon" transform="rotate(11)" opacity=".36"/>
+        <use xlink:href="#ribbon" transform="rotate(31)" opacity=".22"/>
+      </g>
+      <use xlink:href="#orbit" stroke="url(#spectrum)" stroke-width="2" transform="rotate(-29)"/>
+      <g transform="rotate(-29)">
+        <circle cx="-188" r="10" fill="#5cffff" opacity=".25"/><circle cx="-188" r="4.5" fill="#bcfdff"/>
+        <circle cx="188" r="10" fill="#b697ff" opacity=".28"/><circle cx="188" r="4.5" fill="#ecdfff"/>
+      </g>
+      <circle r="91" fill="url(#core)" stroke="url(#spectrum)" stroke-width="1.8"/>
+      <circle r="82" stroke="#fff" stroke-opacity=".15"/>
+      <use xlink:href="#mark" transform="translate(-51.2 -51.2) scale(3.2)" stroke="#effdff" stroke-width="3.4"/>
+    </g>
+  </g>
+</svg>
