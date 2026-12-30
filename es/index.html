@@ -3,10 +3,10 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Deus Ex Machina · LoxoSec</title>
-    <meta name="description" content="Deus Ex Machina es un entorno local de desarrollo para Termux y Linux, con memoria persistente por proyecto, terminal y un estudio web.">
-    <meta property="og:title" content="Deus Ex Machina · LoxoSec">
-    <meta property="og:description" content="Trabaja con tu código desde Termux o Linux. Retoma tus proyectos sin perder el contexto.">
+    <title>DEM V42 Beta 1 · Deus Ex Machina</title>
+    <meta name="description" content="DEM V42 Beta 1 para Android ARM64. Trabaja en Studio desde Termux con memoria por proyecto y modelos locales, sin root.">
+    <meta property="og:title" content="DEM V42 Beta 1 · Deus Ex Machina">
+    <meta property="og:description" content="DEM V42 Beta 1 para Android ARM64. Trabaja en Studio desde Termux con memoria por proyecto y modelos locales, sin root.">
     <meta property="og:url" content="https://git5loxosec.github.io/es/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="LoxoSec">
@@ -18,8 +18,8 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Emblema de Deus Ex Machina con una órbita cian y violeta">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Deus Ex Machina · LoxoSec">
-    <meta name="twitter:description" content="Trabaja con tu código desde Termux o Linux. Retoma tus proyectos sin perder el contexto.">
+    <meta name="twitter:title" content="DEM V42 Beta 1 · Deus Ex Machina">
+    <meta name="twitter:description" content="DEM V42 Beta 1 para Android ARM64. Trabaja en Studio desde Termux con memoria por proyecto y modelos locales, sin root.">
     <meta name="twitter:image" content="https://git5loxosec.github.io/dem-share-es.jpg">
     <meta name="twitter:image:alt" content="Emblema de Deus Ex Machina con una órbita cian y violeta">
     <link rel="canonical" href="https://git5loxosec.github.io/es/">
@@ -31,7 +31,42 @@
     <link rel="stylesheet" href="../dem-home.css">
     <link rel="stylesheet" href="../dem-videos.css?v=2">
     <script src="../dem-videos.js?v=4" defer></script>
-</head>
+<style>
+body{background:#050810;--cyan:#71f7ff;--edge:#213444;--glass:#0a101de6}
+body *{font-family:Arial,Helvetica,sans-serif}
+.gradient-background{background:radial-gradient(ellipse at 78% 18%,#171338,transparent 52%),radial-gradient(ellipse at 14% 47%,#06212b,transparent 55%)}
+.gradient-background>*{display:none}
+.dem-page,.dem-header{max-width:1120px;width:min(91%,1120px)}
+.dem-header{background:#080e19ba;border:1px solid var(--edge);border-radius:16px;box-shadow:none}
+.project-brand strong{font:900 23px Arial;letter-spacing:-1.6px}
+.project-brand span,.feature-label,.eyebrow,.v42 small,.v42 code,.v42 pre{font-family:monospace}
+.hero{position:relative;box-shadow:none;isolation:isolate;background:none;border:0;padding:clamp(20px,4vw,56px) 0;grid-template-columns:1.1fr 1fr;gap:0}
+.hero-text{min-width:0;z-index:1}
+.hero h1{font-size:clamp(52px,8.1vw,106px);line-height:.92;letter-spacing:-.075em;margin:22px 0;background:linear-gradient(110deg,#fff 30%,#95faff 66%,#ae99ff);color:transparent;background-clip:text}
+.hero-art{width:110%;margin:0 0 0 -5%;position:relative;min-width:0;background:radial-gradient(circle,#354ba340,transparent 68%)}
+.hero-art canvas{width:100%;height:auto;display:block;touch-action:pan-y}
+.hero-art b{position:absolute;font:1000 clamp(44px,6vw,80px) Arial;letter-spacing:-.08em;color:white;text-shadow:0 0 22px #5debff88;pointer-events:none}
+.button{border-radius:30px;padding:12px 18px;font-size:15px}
+.hero-actions .button:last-child{order:-1;background:var(--cyan);color:#00151f;border-color:transparent}
+.hero-actions .button-primary{background:#08121c;color:var(--cyan);border-color:#306073}
+.button:hover{filter:brightness(1.18)}
+.release-info{font:13px/1.6 monospace}
+.v42{padding:34px 0;border-top:1px solid #304054;scroll-margin-top:15px}
+.v42 small{letter-spacing:.14em;color:var(--cyan);text-transform:uppercase}
+.v42 h2,.dem-page .videos h2,.capabilities h2{font-size:clamp(28px,3.5vw,44px);letter-spacing:-.05em;line-height:1.08;margin:12px 0 20px}
+.v42 p{font-size:16px;line-height:1.6;color:var(--muted);max-width:78ch;margin:10px 0}
+.v42 a{color:var(--cyan);text-underline-offset:4px}
+.v42 .split{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}
+.v42 table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}
+.v42 td,.v42 th{padding:13px 3px;border-bottom:1px solid var(--edge)}
+.v42 tr>*:first-child{text-align:left}.v42 tr>*:last-child{color:var(--cyan)}
+.v42 summary{cursor:pointer;color:#cec1ff;padding:15px 0}
+.v42 pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;font-size:14px;color:#e5efff;padding:18px;background:#040812;border:1px solid #263948;border-radius:14px;user-select:all}
+.v42 code{color:#aeedff;overflow-wrap:anywhere}
+.v42 button{margin:14px 0;cursor:pointer}
+.capability-grid article{background:linear-gradient(120deg,#0f1a2b,#100f20)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:0}.hero-art{grid-row:1;width:min(66vw,275px);margin:-15px auto -4px}.hero-text{text-align:center}.hero h1{font-size:clamp(32px,10.7vw,68px);margin:14px auto}.wide-break{display:none}.hero .lede{margin:auto}.hero-actions,.release-info{justify-content:center}.v42 .split{display:block}.eyebrow{font-size:11px;letter-spacing:.06em}.hero-actions{gap:7px}.button{padding:10px 12px;font-size:14px}.dem-header nav a{font-size:12px}.dem-header{padding:10px}.dem-page{padding-top:93px}}
+</style></head>
 <body>
     <div class="gradient-background" aria-hidden="true">
         <div class="gradient-sphere sphere-1"></div>
@@ -58,20 +93,33 @@
                 <div class="hero-text">
                     <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Presencia cognitiva autónoma</p>
                     <h1 id="product-title">Deus Ex<br class="wide-break"> Machina</h1>
-                    <p class="lede">Un entorno local de desarrollo para Termux y Linux. Trabaja en la terminal o en Studio, verifica qué cambió y retoma el trabajo donde lo dejaste.</p>
+                    <p class="lede">Cierra la terminal hoy. Mañana, retoma el proyecto con sus decisiones, sus tareas y la última prueba a mano. Studio y el motor HCE-NX se ejecutan en tu Android sin root.</p>
                     <div class="hero-actions">
-                        <a class="button button-primary" href="https://github.com/git5loxosec/deus-ex-machina/releases/download/v2.0.0/DEM-v2.0.0-Termux-Android.zip">Descargar para Termux <span aria-hidden="true">↓</span></a>
+                        <a class="button button-primary" href="https://github.com/git5loxosec/deus-ex-machina/releases/download/v42-beta.1/DEM42-Beta-Privada-1.zip">ZIP · 455 MB <span aria-hidden="true">↓</span></a>
                         <a class="button button-secondary watch-link" href="#videos"><span aria-hidden="true"></span>Ver videos</a>
-                        <a class="button button-secondary" href="https://github.com/git5loxosec/deus-ex-machina/blob/main/docs/GUIA.md">Guía de instalación</a>
+                        <a class="button button-secondary" href="#install">Instalar V42</a>
                     </div>
-                    <p class="release-info"><a href="https://github.com/git5loxosec/deus-ex-machina/releases/tag/v2.0.0">Versión 2.0.0</a> <span aria-hidden="true">·</span> Android ARM64 <span aria-hidden="true">·</span> Termux:API</p>
+                    <p class="release-info"><a href="https://github.com/git5loxosec/deus-ex-machina/releases/tag/v42-beta.1">V42 Beta 1</a> <span aria-hidden="true">·</span> Android ARM64 <span aria-hidden="true">·</span> Termux:API</p>
                 </div>
                 <div class="hero-art" aria-hidden="true">
-                    <img src="../dem-orbit.svg" width="430" height="430" alt="">
+                    <canvas id="core42" width="900" height="900"></canvas><svg style="position:absolute;width:52%;pointer-events:none;filter:drop-shadow(0 0 12px #49eaff88)" viewBox="0 0 302 77" fill="none" stroke="white" stroke-width="13"><path d="M7 26V7H54Q86 7 86 38T54 70H7V40M106 7H186M106 38H173M106 70H186M206 76V9L250 51L294 9V76"/></svg>
                 </div>
             </section>
 
-            <section class="videos" id="videos" aria-labelledby="videos-title">
+            <section class="v42" id="install">
+<small>01 / Termux · Android ARM64</small>
+<h2>Del teléfono a Studio en un comando</h2>
+<p>Instala Termux y Termux:API desde la misma fuente. Reserva 1,4 GB libres para el ZIP y la instalación. Pega este comando en Termux para descargar la beta pública, verificar su huella SHA-256 y abrir Studio.</p>
+<pre id="cmd42">cd "$HOME" &amp;&amp; pkg install -y curl unzip python termux-api &amp;&amp; curl -fL --retry 3 -o DEM42-Beta-Privada-1.zip https://github.com/git5loxosec/deus-ex-machina/releases/download/v42-beta.1/DEM42-Beta-Privada-1.zip &amp;&amp; echo "45f65a08ef7188b5e37e33da87f72834cc1a1f15301f5a1ebbd82485e074efbd  DEM42-Beta-Privada-1.zip" | sha256sum -c - &amp;&amp; unzip -p DEM42-Beta-Privada-1.zip iniciar.sh | bash</pre>
+<button class="button button-primary" id="copy42" aria-live="polite" data-done="Copiado ✓" data-select="Texto seleccionado · Copia manualmente">Copiar comando</button>
+<p>Para volver a abrir Studio, ejecuta <code>bash ~/DEM42/abrir.sh</code>. Para cerrarlo, pulsa <code>Ctrl+C</code>.</p>
+<details><summary>Tus proyectos y el nombre del ZIP</summary><p>La beta guarda los proyectos en <code>~/DEM42/datos</code>. No importa proyectos anteriores automáticamente. Prueba primero con una copia y mantén privado el enlace de sesión. El instalador busca el nombre original del archivo público <code>DEM42-Beta-Privada-1.zip</code>.</p></details></section>
+<section class="v42"><small>02 / HCE-NX · Rust + ONNX Runtime</small>
+<div class="split"><div><h2>¿Qué cambió en V42?</h2>
+<p>El motor reutiliza modelos locales y ajusta el trabajo según la temperatura del teléfono. En cuatro sesiones con tres núcleos de bajo consumo y otras tareas en ejecución, la mediana bajó un 11,8 %. El percentil 95 subió ligeramente.</p></div>
+<table><thead><tr><th>Android ARM64</th><th>V41</th><th>V42</th></tr></thead><tbody><tr><th scope="row">Mediana</th><td>211,82 ms</td><td>186,78 ms</td></tr><tr><th scope="row">P95</th><td>674,27 ms</td><td>698,93 ms</td></tr><tr><th scope="row">&lt; 500 ms</th><td>52/60</td><td>51/60</td></tr></tbody></table></div>
+<p>La primera respuesta tardó unos cuatro segundos. Ambas versiones coincidieron en 60 respuestas de 30 casos distintos. Falta medir la precisión con casos independientes y confirmar el rendimiento con la pantalla apagada.</p>
+<a href="https://github.com/git5loxosec/deus-ex-machina/blob/main/docs/V42.md">Ver el ensayo ↗</a></section><section class="videos" id="videos" aria-labelledby="videos-title">
                 <h2 id="videos-title">DEM en acción</h2>
                 <p class="video-credit">Anuncios con la voz de Alejandra · <a href="https://elevenlabs.io/">ElevenLabs</a></p>
                 <div class="video-grid">
@@ -172,8 +220,7 @@
             </section>
             <section class="system-note" aria-labelledby="docs-title">
                 <div>
-                    <h2 id="docs-title">Núcleo local en Rust. Tú eliges el modelo.</h2>
-                    <p>El historial de tus proyectos se guarda en el dispositivo. Si usas un modelo remoto, una consulta puede incluir contexto del proyecto.</p>
+                    <h2 id="docs-title">Estudio y herramientas</h2><p>V42 inicia en modo local. Indexa libros en la <a href="https://github.com/git5loxosec/deus-ex-machina/blob/main/docs/ESTUDIO.md">biblioteca</a> o configura un servidor local de archivos con el <a href="https://github.com/git5loxosec/deus-ex-machina/blob/main/docs/MCP.md">cliente MCP experimental</a>. Los <a href="https://github.com/git5loxosec/deus-ex-machina/blob/main/docs/PLUGINS.md">plugins</a> externos pueden usar la red.</p>
                 </div>
                 <a href="https://github.com/git5loxosec/deus-ex-machina/blob/main/docs/ARQUITECTURA.md">Ver la arquitectura <span aria-hidden="true">↗</span></a>
             </section>
@@ -203,5 +250,23 @@
         </div>
         <video controls playsinline preload="none" aria-labelledby="clip-title"></video>
     </dialog>
-</body>
+<script>
+const copyBtn=document.querySelector('#copy42'),cmd=document.querySelector('#cmd42');
+copyBtn.onclick=async()=>{try{await navigator.clipboard.writeText(cmd.textContent);copyBtn.textContent=copyBtn.dataset.done}catch{const r=document.createRange();r.selectNodeContents(cmd);const s=getSelection();s.removeAllRanges();s.addRange(r);copyBtn.textContent=copyBtn.dataset.select}};
+(()=>{
+const c=document.querySelector('#core42'),g=c.getContext('2d'),reduce=matchMedia('(prefers-reduced-motion: reduce)');
+let frame,visible=false,t=0,last=0,x=0,y=0;
+const points=Array.from({length:1700},(_,i)=>{let h=1-2*i/1700,a=i*2.399963,r=Math.sqrt(1-h*h);return [r*Math.cos(a),h,r*Math.sin(a)]});
+function draw(){
+g.clearRect(0,0,900,900);g.save();g.translate(450,450);g.rotate(-.36);
+for(let i=0;i<4;i++){g.save();g.rotate(i*.34-.46);g.beginPath();g.ellipse(0,0,405-i*13,105+i*21,0,0,7);g.strokeStyle=i%2?'#af78ff73':'#63ecff63';g.lineWidth=1.5;g.stroke();let a=t*(i%2?1:-1)+i*4;g.beginPath();g.arc((405-i*13)*Math.cos(a),(105+i*21)*Math.sin(a),5,0,7);g.fillStyle='#dcffff';g.shadowBlur=20;g.shadowColor='cyan';g.fill();g.restore()}
+let a=t*.21+x,b=.38+y,sa=Math.sin(a),ca=Math.cos(a),sb=Math.sin(b),cb=Math.cos(b);
+for(let [u,v,w] of points){let z=w*ca-u*sa,X=u*ca+w*sa,Y=v*cb-z*sb,Z=z*cb+v*sb,k=274+12*Math.sin(8*v+t*2+u*4),d=2.9+Z*1.55;g.globalAlpha=(.56+.42*Z)*(X*X+Y*Y<.32?.22:1);g.fillStyle=X+Y*.52>.24?'#ae89ff':'#67f8ff';g.fillRect(X*k,Y*k,d,d)}
+g.restore()}
+function tick(n){if(n-last>40){t+=Math.min(80,n-last)/1000;last=n;draw()}frame=requestAnimationFrame(tick)}
+function sync(){cancelAnimationFrame(frame);draw();if(visible&&!document.hidden&&!reduce.matches)frame=requestAnimationFrame(tick)}
+c.onpointermove=e=>{if(!reduce.matches){x=e.offsetX/c.clientWidth-.5;y=e.offsetY/c.clientHeight-.5}};
+new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(c);document.addEventListener('visibilitychange',sync);reduce.addEventListener('change',sync);draw()
+})();
+</script></body>
 </html>
