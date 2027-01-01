@@ -120,11 +120,11 @@ body *{font-family:Arial,Helvetica,sans-serif}
 <table><thead><tr><th>Android ARM64</th><th>V41</th><th>V42</th></tr></thead><tbody><tr><th scope="row">Median</th><td>211.82 ms</td><td>186.78 ms</td></tr><tr><th scope="row">P95</th><td>674.27 ms</td><td>698.93 ms</td></tr><tr><th scope="row">&lt; 500 ms</th><td>52/60</td><td>51/60</td></tr></tbody></table></div>
 <p>The first response took about four seconds. Both versions agreed on 60 outputs across 30 distinct cases. Independent accuracy and screen-off performance still need testing.</p>
 <a href="https://github.com/git5loxosec/deus-ex-machina/blob/main/docs/V42.md">Read the test report ↗</a></section>
-<section class="v42" id="next-release"><small>03 / Improvements in review</small>
+<section class="v42" id="next-release"><small>03 / V42 Beta 2 in preparation</small>
 <h2>More reliable providers, safer autonomy, persistent context</h2>
-<p>Upcoming changes improve OpenRouter Free compatibility, add NVIDIA NIM setup, and clarify the safeguards for Hugging Face and Google AI Studio. If a model proposes an out-of-scope terminal action, DEM blocks that action, explains why and lets the model replan instead of pausing every provider. Follow-up context retains more of the project thread.</p>
-<p>These changes are being prepared and are not included in the downloadable V42 beta.</p>
-<a href="https://github.com/git5loxosec/deus-ex-machina/pull/2">Review the proposed changes ↗</a></section>
+<p>The source updates are now on the main branch: OpenRouter Free compatibility, NVIDIA NIM setup, and clearer safeguards for Hugging Face and Google AI Studio. When a model proposes an out-of-scope terminal action, DEM blocks only that action, explains why and lets the model replan instead of pausing every provider. Follow-up context retains more of the project thread.</p>
+<p>The Android Beta 2 package is still being prepared. The downloadable V42 Beta 1 does not include these changes.</p>
+<a href="https://github.com/git5loxosec/deus-ex-machina/commit/1855a44dfb2fc3da950d7d53f2061ca22b98aa8d">View the merged source ↗</a></section>
 <section class="videos" id="videos" aria-labelledby="videos-title">
                 <h2 id="videos-title">DEM in action</h2>
                 <p class="video-credit">Spanish narration by Alejandra · <a href="https://elevenlabs.io/">ElevenLabs</a></p>
