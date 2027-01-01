@@ -119,7 +119,13 @@ body *{font-family:Arial,Helvetica,sans-serif}
 <p>El motor reutiliza modelos locales y ajusta el trabajo según la temperatura del teléfono. En cuatro sesiones con tres núcleos de bajo consumo y otras tareas en ejecución, la mediana bajó un 11,8 %. El percentil 95 subió ligeramente.</p></div>
 <table><thead><tr><th>Android ARM64</th><th>V41</th><th>V42</th></tr></thead><tbody><tr><th scope="row">Mediana</th><td>211,82 ms</td><td>186,78 ms</td></tr><tr><th scope="row">P95</th><td>674,27 ms</td><td>698,93 ms</td></tr><tr><th scope="row">&lt; 500 ms</th><td>52/60</td><td>51/60</td></tr></tbody></table></div>
 <p>La primera respuesta tardó unos cuatro segundos. Ambas versiones coincidieron en 60 respuestas de 30 casos distintos. Falta medir la precisión con casos independientes y confirmar el rendimiento con la pantalla apagada.</p>
-<a href="https://github.com/git5loxosec/deus-ex-machina/blob/main/docs/V42.md">Ver el ensayo ↗</a></section><section class="videos" id="videos" aria-labelledby="videos-title">
+<a href="https://github.com/git5loxosec/deus-ex-machina/blob/main/docs/V42.md">Ver el ensayo ↗</a></section>
+<section class="v42" id="next-release"><small>03 / Mejoras en revisión</small>
+<h2>Proveedores fiables, autonomía segura y contexto persistente</h2>
+<p>Los próximos cambios mejoran la compatibilidad con OpenRouter Free, añaden la configuración de NVIDIA NIM y aclaran las protecciones de Hugging Face y Google AI Studio. Si un modelo propone una acción de terminal fuera del pedido, DEM la bloquea, explica el motivo y le permite replantear en vez de pausar todos los proveedores. El contexto conserva más del hilo del proyecto para continuar el trabajo.</p>
+<p>Estos cambios están en preparación y todavía no forman parte de la beta V42 descargable.</p>
+<a href="https://github.com/git5loxosec/deus-ex-machina/pull/2">Revisar la propuesta ↗</a></section>
+<section class="videos" id="videos" aria-labelledby="videos-title">
                 <h2 id="videos-title">DEM en acción</h2>
                 <p class="video-credit">Anuncios con la voz de Alejandra · <a href="https://elevenlabs.io/">ElevenLabs</a></p>
                 <div class="video-grid">
